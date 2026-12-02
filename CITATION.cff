@@ -1,0 +1,47 @@
+
+cff-version: 1.2.0
+
+message: "If you use this software in your research, please cite this repository and the publications relevant to your work, as listed in the README."
+
+title: "Unsupervised Learning for Shearography-Based Defect Detection"
+
+type: software
+
+authors:
+  - family-names: Krause
+    given-names: Jessica
+    orcid: "https://orcid.org/0009-0001-2257-457X"
+
+  - family-names: Schuler
+    given-names: Nicolas
+    orcid: "https://orcid.org/0009-0007-4098-1244"
+
+  - family-names: von Freymann
+    given-names: Georg
+
+  - family-names: Schuth
+    given-names: Michael
+
+abstract: >
+  Research software for the automated evaluation of
+  shearographic measurement data, including unsupervised,
+  weakly supervised, supervised, and zero-shot learning
+  approaches for industrial defect detection.
+
+repository-code: "https://github.com/JessicaPlassmann/Unsupervised-Shearography"
+
+license: MIT
+
+keywords:
+  - Shearography
+  - Non-destructive testing
+  - Optical metrology
+  - Anomaly detection
+  - Defect detection
+  - Machine learning
+  - Deep learning
+  - Computer vision
+  - Unsupervised learning
+  - Weakly supervised learning
+  - Supervised learning
+  - Zero-shot learning
