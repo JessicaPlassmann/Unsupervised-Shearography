@@ -1,23 +1,27 @@
 # Unsupervised Learning for Shearography-Based Defect Detection
 
-This repository serves as a central collection point for data, code, and results related to our ongoing research on the **automated evaluation of shearographic measurement data**, with a particular focus on **unsupervised** and **weakly supervised learning** approaches.
 
-We aim to explore and evaluate methods that reduce or eliminate the need for manual labeling in the context of defect detection using shearography.
+This repository brings together research code, experimental results, and dataset resources for the automated evaluation of shearographic measurement data.
+
+The research focuses on machine learning-based defect detection, including unsupervised, weakly supervised, supervised, and zero-shot learning approaches, with the aim of reducing manual annotation effort and supporting automated non-destructive testing.
+
 
 ## Repository Scope
 
-The repository is structured to support a growing set of contributions in this research direction. It includes:
+The repository includes:
 
-- A curated dataset of shearographic image data
-- Representative image samples categorized by structure and defect presence
-- Code used in our publications and experiments
-- Scripts and models for unsupervised and weakly supervised learning tasks
+- Resources for the Shearographic Anomaly Detection Dataset (SADD)
+- Representative shearographic measurement samples
+- Code and experimental configurations associated with published research
+- Unsupervised anomaly detection methods
+- Automated annotation and weakly supervised defect detection
+- Supervised multiclass object detection
+- Evaluation scripts and experimental results
 
-New modules and datasets may be added in the future as this line of research evolves.
 
 ## Prepare the Dataset & Repository
 
-1. Download the Shearographic Anomaly Detection Dataset (SADD) using [this DOI](https://doi.org/10.5281/zenodo.17631257): 10.5281/zenodo.17631257 (size: ~ 5GB)
+1. Download the Shearographic Anomaly Detection Dataset (SADD) from [Zenodo](https://doi.org/10.5281/zenodo.17631256) (approximately 5 GB). For reproduction of published experiments, select the dataset version associated with the corresponding study.
 2. Extract the content of the downloaded zip file into `./resources/data/dataset`, resulting in a folder structure like `./resources/data/dataset/SADD/images` etc.
 3. Install Torch with GPU support using `pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124` or similar depending on your CUDA version
 4. [Set up your virtual environment](https://docs.python.org/3/library/venv.html) and install the required packages using `pip install -r requirements.txt` (be sure to install torch GPU support beforehand), see `./requirements.txt`
@@ -61,6 +65,22 @@ The Shearographic Anomaly Detection Dataset (SADD) is publicly available on Zeno
 
 - [All dataset versions](https://doi.org/10.5281/zenodo.17631256)
 
+
+## Reproducibility
+
+The code revision associated with the experiments reported in the [SADD journal article](https://doi.org/10.1007/s00138-026-01948-0) is available at:
+
+- [Commit 4ca33fa](https://github.com/JessicaPlassmann/Unsupervised-Shearography/commit/4ca33fa)
+
+For reproduction of published experiments, please refer to the corresponding dataset version, code revision, experimental configuration, and environment setup.
+
+The unsupervised and weakly supervised experiments reported in Use Cases 1 and 3 were conducted without a fixed random seed. Exact numerical reproduction of individual training runs is
+therefore not guaranteed.
+
+The supervised multiclass experiments reported in Use Case 2 were conducted using a fixed random seed of 42.
+
+Subsequent repository revisions may contain documentation updates or additional research contributions.
+
 ## Related Software
 
 - [InterShear](https://github.com/JessicaPlassmann/InterShear):
@@ -76,4 +96,11 @@ The Shearographic Anomaly Detection Dataset (SADD) is publicly available on Zeno
 The original repository namespace is retained to preserve the accessibility of resources referenced in earlier scientific publications.
 
 For questions, bug reports, or suggestions, please use the GitHub Issues section.
+
+
+## License
+
+- **Source code:** [MIT License](./LICENSE)
+- **Research dataset (SADD):**
+  [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
