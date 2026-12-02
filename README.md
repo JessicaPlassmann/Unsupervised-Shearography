@@ -57,11 +57,9 @@ This repository accompanies research on automated shearographic inspection, mach
 
 ## Research Dataset
 
-The Shearographic Anomaly Detection Dataset (SADD) is
-publicly available on Zenodo under the CC BY 4.0 license.
+The Shearographic Anomaly Detection Dataset (SADD) is publicly available on Zenodo under the CC BY 4.0 license.
 
 - [All dataset versions](https://doi.org/10.5281/zenodo.17631256)
-- [Dataset version 1.1.0](https://doi.org/10.5281/zenodo.18301911)
 
 ## Related Software
 
